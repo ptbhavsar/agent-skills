@@ -1,0 +1,44 @@
+{
+  "name": "supply-chain-blocker",
+  "version": "1.0.0",
+  "description": "Generic skill for blocking malicious packages across any package registry",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "example": "npx ts-node example-usage.ts",
+    "lint": "eslint src --ext .ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "supply-chain",
+    "security",
+    "package-registry",
+    "malware",
+    "npm",
+    "pypi",
+    "maven",
+    "docker",
+    "cloudsmith",
+    "artifactory"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  }
+}
